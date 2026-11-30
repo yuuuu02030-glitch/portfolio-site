@@ -1,0 +1,178 @@
+<!doctype html>
+<html lang="ja">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <meta
+      name="description"
+      content="React・Spring Bootで作った、住宅総合展示場の来場予約・顧客管理アプリです。"
+    />
+    <title>IEMIRU APP | yuu onodera</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500&family=Noto+Sans+JP:wght@400;700&family=Silkscreen&family=Unbounded:wght@500;700;800&display=swap"
+      rel="stylesheet"
+    />
+    <link rel="stylesheet" href="../css/base.css" />
+    <link rel="stylesheet" href="../css/common.css" />
+    <link rel="stylesheet" href="../css/pages.css" />
+  </head>
+
+  <body>
+    <header class="header">
+      <a class="logo" href="../index.html">yuu onodera<span>.</span></a>
+
+      <button
+        type="button"
+        class="hamburger"
+        aria-label="メニューを開く"
+        aria-expanded="false"
+        aria-controls="menu"
+      >
+        <span class="hamburger-line"></span>
+        <span class="hamburger-line"></span>
+        <span class="hamburger-line"></span>
+      </button>
+
+      <nav class="menu" id="menu" aria-label="メインメニュー">
+        <ul role="list">
+          <li>
+            <a href="../index.html">HOME</a>
+          </li>
+          <li>
+            <a href="../creation.html" aria-current="page">CREATION</a>
+          </li>
+          <li>
+            <a href="../about.html">ABOUT</a>
+          </li>
+          <li>
+            <a href="../contact.html">CONTACT</a>
+          </li>
+        </ul>
+      </nav>
+    </header>
+
+    <main class="work-detail">
+      <h1 class="detail-title">IEMIRU APP</h1>
+
+      <div class="img-detail">
+        <img
+          src="../images/iemiru-customer.webp"
+          alt="お客様画面：トップ、来場予約、予約完了"
+        />
+        <img
+          src="../images/iemiru-staff-reservations.webp"
+          alt="スタッフ画面：日ごとの予約一覧"
+        />
+        <img
+          src="../images/iemiru-staff-customer.webp"
+          alt="管理職画面：顧客詳細と見学記録"
+        />
+      </div>
+
+      <div class="explanations">
+        <section>
+          <h2 class="sub-heading">OVERVIEW</h2>
+          <p class="sub-text">
+            住宅総合展示場の来場予約・見学記録と、スタッフ向けの顧客管理ができるWebアプリです。
+          </p>
+        </section>
+        <section>
+          <h2 class="sub-heading">BACKGROUND</h2>
+          <p class="sub-text">
+            住宅営業として、地域の工務店と合同で住宅総合展示場を運営していました。
+            お客様に紙で記入していただいた情報を、スタッフがスプレッドシートに手入力し、必要な情報を探すのも一苦労でした。
+            お客様と働く人、両方の負担を減らしたいと思い制作しました。
+          </p>
+        </section>
+        <section>
+          <h2 class="sub-heading">FEATURES</h2>
+          <ul class="sub-text">
+            <li>・お客様：モデルハウス一覧、来場予約、見学記録の登録</li>
+            <li>・スタッフ：予約状況の確認、顧客情報の登録</li>
+            <li>・管理職：顧客情報の一覧・編集・削除</li>
+          </ul>
+        </section>
+        <section>
+          <h2 class="sub-heading">TECH</h2>
+          <p class="sub-text">
+            React / Java（Spring Boot）/ Spring Security / MySQL / Docker /
+            Figma
+          </p>
+        </section>
+        <section>
+          <h2 class="sub-heading">POINT</h2>
+          <ul class="sub-text">
+            <li>
+              ・権限ごとに見られる情報を分け、個人情報は管理職だけが閲覧できるようにしました。
+            </li>
+            <li>
+              ・接客準備用の画面では、住所を市区町村までに絞って表示しています。
+            </li>
+            <li>
+              ・会員登録なしで、受付番号と電話番号だけで見学記録をつけられるようにしました。
+            </li>
+          </ul>
+        </section>
+        <section>
+          <h2 class="sub-heading">LINK</h2>
+          <p class="sub-text">
+            GitHub
+            <svg class="icon" viewBox="0 0 24 24" aria-hidden="true">
+              <path d="M2 12h17.5M12 4.5l7.5 7.5-7.5 7.5" />
+            </svg>
+            <a
+              href="https://github.com/yuuuu02030-glitch/iemiru_app"
+              target="_blank"
+              rel="noopener"
+            >
+              github.com/yuuuu02030-glitch/iemiru_app
+            </a>
+          </p>
+        </section>
+      </div>
+
+      <a href="../creation.html" class="back">
+        <svg class="icon" viewBox="0 0 24 24" aria-hidden="true">
+          <path d="M22 12H4.5M12 4.5L4.5 12 12 19.5" />
+        </svg>
+        BACK
+      </a>
+    </main>
+
+    <footer class="footer">
+      <div class="footer-inner">
+        <small>(C) 2026 / yuu onodera</small>
+        <div class="footer-link">
+          <a
+            href="https://github.com/yuuuu02030-glitch"
+            target="_blank"
+            rel="noopener"
+          >
+            GitHub
+            <svg class="icon" viewBox="0 0 24 24" aria-hidden="true">
+              <path d="M5 19L17.5 6.5M7.5 6.5h10v10" />
+            </svg>
+          </a>
+          <a href="mailto:yuuuu.02030@gmail.com">
+            E-mail
+            <svg class="icon" viewBox="0 0 24 24" aria-hidden="true">
+              <path d="M5 19L17.5 6.5M7.5 6.5h10v10" />
+            </svg>
+          </a>
+          <a href="#">
+            TOP
+            <svg class="icon" viewBox="0 0 24 24" aria-hidden="true">
+              <path d="M12 22V4.5M4.5 12L12 4.5 19.5 12" />
+            </svg>
+          </a>
+        </div>
+      </div>
+    </footer>
+
+    <script src="../js/light.js"></script>
+    <script src="../js/menu.js"></script>
+    <script src="../js/transition.js"></script>
+  </body>
+</html>
