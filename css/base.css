@@ -1,0 +1,149 @@
+:root {
+  --color-bg: #000000;
+  --color-text: #ffffff;
+  --color-accent: #4ade80;
+  --color-accent-sub: #2dd4bf;
+  --color-sub: #888888;
+  --color-line: #333333;
+  --color-placeholder: #8e8e93;
+  --space-side: 45px;
+  --font-head: "Unbounded", sans-serif;
+  --font-pixel: "Silkscreen", monospace;
+  --font-body: "Inter", "Noto Sans JP", sans-serif;
+}
+
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+body {
+  background: var(--color-bg);
+  color: var(--color-text);
+  font-family: var(--font-body);
+  line-height: 1.8;
+}
+
+.header,
+main,
+.footer-inner {
+  padding-inline: var(--space-side);
+}
+
+img,
+svg {
+  display: block;
+  max-width: 100%;
+}
+
+button {
+  background: none;
+  border: none;
+  cursor: pointer;
+  font: inherit;
+  color: inherit;
+}
+
+a {
+  text-decoration: none;
+  color: inherit;
+}
+
+ul,
+ol {
+  list-style: none;
+}
+
+.header {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  margin-top: 53px;
+  position: relative;
+}
+
+.logo {
+  font-family: var(--font-head);
+  font-weight: 700;
+  font-size: 20px;
+}
+
+.logo span {
+  color: var(--color-accent);
+}
+
+.hamburger {
+  position: relative;
+  width: 44px;
+  height: 44px;
+  z-index: 10;
+}
+
+.hamburger-line {
+  position: absolute;
+  right: 2px;
+  width: 40px;
+  height: 4px;
+  background: var(--color-text);
+  border-radius: 2px;
+}
+
+.hamburger-line:nth-child(1) {
+  top: 10px;
+}
+
+.hamburger-line:nth-child(2) {
+  top: 20px;
+}
+
+.hamburger-line:nth-child(3) {
+  top: 30px;
+  width: 24px;
+}
+
+.menu {
+  position: fixed;
+  inset: 0;
+  background: var(--color-bg);
+  text-align: center;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  opacity: 0;
+  visibility: hidden;
+}
+
+.menu a[aria-current="page"] {
+  color: var(--color-accent);
+}
+
+.menu li {
+  font-family: var(--font-head);
+  font-size: 96px;
+  font-weight: 800;
+}
+
+.menu.is-open {
+  opacity: 1;
+  visibility: visible;
+}
+
+.hamburger[aria-expanded="true"] .hamburger-line:nth-child(1) {
+  top: 20px;
+  transform: rotate(45deg);
+}
+.hamburger[aria-expanded="true"] .hamburger-line:nth-child(2) {
+  opacity: 0;
+}
+.hamburger[aria-expanded="true"] .hamburger-line:nth-child(3) {
+  top: 20px;
+  width: 40px;
+  transform: rotate(-45deg);
+}
+
+@media (max-width: 768px) {
+  :root {
+    --space-side: 20px;
+  }
+}
