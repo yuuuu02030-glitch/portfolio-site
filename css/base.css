@@ -10,6 +10,8 @@
   --font-head: "Unbounded", sans-serif;
   --font-pixel: "Silkscreen", monospace;
   --font-body: "Inter", "Noto Sans JP", sans-serif;
+  --z-menu: 50;
+  --z-hamburger: 60;
 }
 
 * {
@@ -19,6 +21,9 @@
 }
 
 body {
+  display: flex;
+  flex-direction: column;
+  min-height: 100svh;
   background: var(--color-bg);
   color: var(--color-text);
   font-family: var(--font-body);
@@ -77,7 +82,7 @@ ol {
   position: relative;
   width: 44px;
   height: 44px;
-  z-index: 10;
+  z-index: var(--z-hamburger);
 }
 
 .hamburger-line {
@@ -112,6 +117,7 @@ ol {
   align-items: center;
   opacity: 0;
   visibility: hidden;
+  z-index: var(--z-menu);
 }
 
 .menu a[aria-current="page"] {

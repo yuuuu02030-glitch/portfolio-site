@@ -1,0 +1,42 @@
+.home {
+  position: relative;
+  flex: 1;
+  padding-top: 103px;
+}
+
+.hero-sub {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+  padding-bottom: 15px;
+  font-family: var(--font-pixel);
+  font-size: 18px;
+}
+
+.hero-title {
+  display: flex;
+  flex-direction: column;
+  line-height: 1.1;
+  gap: 30px;
+  font-family: var(--font-head);
+  font-size: 112px;
+  font-weight: 800;
+}
+
+.open-to-work {
+  position: absolute;
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  left: var(--space-side);
+  bottom: 44px;
+  font-family: var(--font-pixel);
+  font-size: 16px;
+}
+
+.dot {
+  height: 15px;
+  width: 15px;
+  border-radius: 50%;
+  background: var(--color-accent);
+}
