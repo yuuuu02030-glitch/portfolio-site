@@ -7,11 +7,12 @@
   --color-line: #333333;
   --color-placeholder: #8e8e93;
   --space-side: 45px;
+  --space-bottom: 120px;
+  --z-menu: 50;
+  --z-hamburger: 60;
   --font-head: "Unbounded", sans-serif;
   --font-pixel: "Silkscreen", monospace;
   --font-body: "Inter", "Noto Sans JP", sans-serif;
-  --z-menu: 50;
-  --z-hamburger: 60;
 }
 
 * {
@@ -34,6 +35,14 @@ body {
 main,
 .footer-inner {
   padding-inline: var(--space-side);
+}
+
+main {
+  padding-bottom: var(--space-bottom);
+}
+
+.home {
+  padding-bottom: 0;
 }
 
 img,
@@ -78,6 +87,7 @@ ol {
   color: var(--color-accent);
 }
 
+/* メニュー画面 */
 .hamburger {
   position: relative;
   width: 44px;
@@ -148,8 +158,46 @@ ol {
   transform: rotate(-45deg);
 }
 
+/* フッター */
+.footer {
+  border-top: solid 1px var(--color-line);
+}
+
+.footer-inner {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  padding-block: 40px;
+  font-family: var(--font-pixel);
+  font-size: 13px;
+}
+
+.footer small {
+  color: var(--color-sub);
+}
+
+.footer-link {
+  display: flex;
+  gap: 48px;
+  font-size: 13px;
+}
+
+.icon {
+  display: inline-block;
+  width: 0.9em;
+  height: 0.9em;
+  vertical-align: -0.1em;
+  fill: none;
+  stroke: currentColor;
+  stroke-width: 3;
+  stroke-linecap: butt;
+  stroke-linejoin: miter;
+}
+
+/* スマホ画面 */
 @media (max-width: 768px) {
   :root {
     --space-side: 20px;
+    --space-bottom: 80px;
   }
 }
