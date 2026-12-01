@@ -5,6 +5,76 @@
   padding-top: 103px;
 }
 
+.bg-glows {
+  position: fixed;
+  inset: 0;
+  overflow: hidden;
+  z-index: -2;
+}
+
+.glow {
+  position: absolute;
+  border-radius: 50%;
+  filter: blur(160px);
+}
+
+.glow-1 {
+  top: -15%;
+  right: -10%;
+  width: 620px;
+  height: 620px;
+  background: var(--color-accent);
+  opacity: 0.32;
+  animation: drift1 10s ease-in-out infinite alternate;
+}
+
+.glow-2 {
+  bottom: -20%;
+  left: -10%;
+  width: 560px;
+  height: 560px;
+  background: var(--color-accent-sub);
+  opacity: 0.24;
+  animation: drift2 13s ease-in-out infinite alternate;
+}
+
+.glow-3 {
+  bottom: -10%;
+  right: 15%;
+  width: 420px;
+  height: 420px;
+  background: var(--color-accent);
+  opacity: 0.18;
+  animation: drift3 7s ease-in-out infinite alternate;
+}
+
+@keyframes drift1 {
+  from {
+    transform: translate(0, 0) scale(1);
+  }
+  to {
+    transform: translate(-350px, 200px) scale(1.15);
+  }
+}
+
+@keyframes drift2 {
+  from {
+    transform: translate(0, 0) scale(1);
+  }
+  to {
+    transform: translate(400px, -250px) scale(0.9);
+  }
+}
+
+@keyframes drift3 {
+  from {
+    transform: translate(0, 0) scale(1);
+  }
+  to {
+    transform: translate(-300px, -200px) scale(1.2);
+  }
+}
+
 .hero-sub {
   display: flex;
   align-items: center;
@@ -93,6 +163,7 @@
 
 @media (prefers-reduced-motion: reduce) {
   .hero-line span,
+  .glow,
   .dot::after {
     animation: none;
   }
