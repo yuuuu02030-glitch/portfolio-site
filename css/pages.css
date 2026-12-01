@@ -449,6 +449,7 @@
   .hero-sub {
     font-size: 14px;
     gap: 5px;
+    padding-bottom: 8px;
   }
 
   .hero-sub img {
@@ -463,5 +464,42 @@
   .glow-2,
   .glow-3 {
     display: none;
+  }
+
+  /* CREATION */
+  .work-row {
+    width: 100%;
+    height: auto;
+    display: flex;
+    flex-direction: column-reverse;
+    align-items: stretch;
+    gap: 16px;
+    padding: 16px 0;
+  }
+
+  .work-info {
+    grid-template-columns: auto 1fr;
+    column-gap: 16px;
+  }
+  .work-num {
+    font-size: 13px;
+  }
+
+  .work-title {
+    font-size: 20px;
+  }
+
+  .work-tags {
+    font-size: 10px;
+  }
+
+  .work-thumb {
+    height: auto;
+  }
+
+  .work-thumb img {
+    max-width: 100%;
+    height: auto;
+    filter: none;
   }
 }
