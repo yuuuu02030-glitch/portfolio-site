@@ -52,6 +52,7 @@
   grid-template-columns: 1fr 433px;
   align-items: center;
   height: 315px;
+  position: relative;
   border-bottom: 1px solid var(--color-line);
 }
 
@@ -69,7 +70,7 @@
 
 .work-title {
   display: flex;
-  gap: 28px;
+  gap: 8px;
   font-family: var(--font-head);
   font-weight: 500;
   font-size: 40px;
@@ -93,8 +94,43 @@
   height: 100%;
   object-fit: cover;
   object-position: top;
+  filter: brightness(0.5);
+  transition: filter 0.35s ease-out;
 }
 
+.work-row .icon {
+  opacity: 0;
+  transform: translateX(-12px);
+  transition:
+    opacity 0.3s ease-out,
+    transform 0.3s ease-out;
+}
+
+.work-row:hover .icon {
+  opacity: 1;
+  transform: translateX(0);
+}
+
+.work-row:hover .work-thumb img {
+  filter: brightness(1);
+}
+
+.work-row::after {
+  content: "";
+  position: absolute;
+  left: 0;
+  bottom: -1px;
+  width: 100%;
+  height: 2px;
+  background: var(--color-accent);
+  transform: scaleX(0);
+  transform-origin: left;
+  transition: transform 0.35s ease-out;
+}
+
+.work-row:hover::after {
+  transform: scaleX(1);
+}
 /* WORKS */
 .work-detail {
   max-width: 1040px;
@@ -150,6 +186,25 @@
   margin-top: 48px;
 }
 
+.back .icon {
+  display: inline-block;
+  transition:
+    transform 0.25s,
+    color 0.25s;
+}
+
+.sub-text a:hover,
+.sub-text a:focus-visible {
+  color: var(--color-accent);
+  text-decoration: underline;
+}
+
+.back:hover .icon,
+.back:focus-visible .icon {
+  transform: translateX(-4px);
+  color: var(--color-accent);
+}
+
 /* ABOUT */
 .about-detail {
   display: flex;
@@ -196,4 +251,56 @@
 
 .skills dd {
   margin-bottom: 18px;
+}
+
+/* CONTACT */
+
+.contact-detail {
+  display: flex;
+  gap: 44px;
+}
+
+.contact-box {
+  display: flex;
+  position: relative;
+  border: 1px solid var(--color-line);
+  height: 640px;
+  flex: 1;
+  font-family: var(--font-head);
+  font-weight: 700;
+  font-size: 48px;
+  justify-content: center;
+  align-items: center;
+  overflow: hidden;
+  isolation: isolate;
+  transition: color 0.4s ease-out;
+}
+
+.contact-arrow {
+  position: absolute;
+  top: 32px;
+  right: 32px;
+  width: 40px;
+  height: 40px;
+  color: var(--color-bg);
+}
+
+.contact-box::after {
+  position: absolute;
+  content: "";
+  inset: 0;
+  background: var(--color-accent);
+  transform: translateY(100%);
+  transition: transform 0.4s ease-out;
+  z-index: -1;
+}
+
+.contact-box:hover::after,
+.contact-box:focus-visible::after {
+  transform: translateY(0);
+}
+
+.contact-box:hover,
+.contact-box:focus-visible {
+  color: var(--color-bg);
 }

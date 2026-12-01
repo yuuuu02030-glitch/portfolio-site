@@ -1,3 +1,23 @@
+/* ヘッダー */
+.header {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  margin-top: 53px;
+  position: relative;
+}
+
+.logo {
+  font-family: var(--font-head);
+  font-weight: 700;
+  font-size: 20px;
+}
+
+.logo span {
+  color: var(--color-accent);
+}
+
+/* ページヘッダー */
 .page-head {
   padding: 32px 0;
 }
@@ -14,4 +34,138 @@
   font-size: 16px;
   color: var(--color-sub);
   letter-spacing: 0.1em;
+}
+
+/* メニュー画面 */
+.hamburger {
+  position: relative;
+  width: 44px;
+  height: 44px;
+  z-index: var(--z-hamburger);
+}
+
+.hamburger-line {
+  position: absolute;
+  right: 2px;
+  width: 40px;
+  height: 4px;
+  background: var(--color-text);
+  border-radius: 2px;
+}
+
+.hamburger-line:nth-child(1) {
+  top: 10px;
+}
+
+.hamburger-line:nth-child(2) {
+  top: 20px;
+}
+
+.hamburger-line:nth-child(3) {
+  top: 30px;
+  width: 24px;
+}
+
+.menu {
+  position: fixed;
+  inset: 0;
+  background: var(--color-bg);
+  text-align: center;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  opacity: 0;
+  visibility: hidden;
+  z-index: var(--z-menu);
+}
+
+.menu a[aria-current="page"] {
+  color: var(--color-accent);
+}
+
+.menu li {
+  font-family: var(--font-head);
+  font-size: 96px;
+  font-weight: 800;
+}
+
+.menu.is-open {
+  opacity: 1;
+  visibility: visible;
+}
+
+.hamburger[aria-expanded="true"] .hamburger-line:nth-child(1) {
+  top: 20px;
+  transform: rotate(45deg);
+}
+.hamburger[aria-expanded="true"] .hamburger-line:nth-child(2) {
+  opacity: 0;
+}
+.hamburger[aria-expanded="true"] .hamburger-line:nth-child(3) {
+  top: 20px;
+  width: 40px;
+  transform: rotate(-45deg);
+}
+
+.menu a {
+  display: inline-block;
+  transition:
+    transform 0.25s,
+    color 0.25s;
+}
+
+.menu a:hover,
+.menu a:focus-visible {
+  transform: translateY(4px);
+  color: var(--color-accent);
+}
+
+/* フッター */
+.footer {
+  border-top: solid 1px var(--color-line);
+}
+
+.footer-inner {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  padding-block: 40px;
+  font-family: var(--font-pixel);
+  font-size: 13px;
+}
+
+.footer small {
+  color: var(--color-sub);
+}
+
+.footer-link {
+  display: flex;
+  gap: 48px;
+  font-size: 13px;
+}
+
+.footer a .icon {
+  display: inline-block;
+  transition:
+    transform 0.25s,
+    color 0.25s;
+}
+
+.footer a:hover .icon,
+.footer a:focus-visible .icon {
+  transform: translateY(-4px);
+  color: var(--color-accent);
+}
+
+/* アイコン */
+.icon {
+  display: inline-block;
+  width: 0.9em;
+  height: 0.9em;
+  vertical-align: -0.1em;
+  fill: none;
+  stroke: currentColor;
+  stroke-width: 3;
+  stroke-linecap: butt;
+  stroke-linejoin: miter;
 }
