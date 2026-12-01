@@ -36,6 +36,23 @@
   letter-spacing: 0.1em;
 }
 
+.lit-wrap {
+  position: relative;
+}
+
+.lit {
+  position: absolute;
+  inset: 0;
+  color: var(--color-accent);
+  pointer-events: none;
+  mask-image: radial-gradient(
+    circle 300px at var(--lx, -999px) var(--ly, -999px),
+    #000 0%,
+    rgb(0, 0, 0, 0.5) 45%,
+    transparent 100%
+  );
+}
+
 /* メニュー画面 */
 .hamburger {
   position: relative;
@@ -168,4 +185,10 @@
   stroke-width: 3;
   stroke-linecap: butt;
   stroke-linejoin: miter;
+}
+
+@media (hover: none) {
+  .lit {
+    display: none;
+  }
 }

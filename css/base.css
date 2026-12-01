@@ -1,3 +1,4 @@
+/* 共通部分 */
 :root {
   --color-bg: #000000;
   --color-text: #ffffff;
@@ -69,10 +70,59 @@ ol {
   list-style: none;
 }
 
+/* マウスストーカー */
+
+.mouse-light {
+  position: fixed;
+  top: 0;
+  left: 0;
+  pointer-events: none;
+  width: 700px;
+  height: 700px;
+  border-radius: 50%;
+  background: radial-gradient(
+    circle,
+    rgba(74, 222, 128, 0.42) 0%,
+    rgba(74, 222, 128, 0.14) 35%,
+    rgba(74, 222, 128, 0) 70%
+  );
+  z-index: -1;
+  translate: calc(var(--x, -999px) - 350px) calc(var(--y, -999px) - 350px);
+  transition:
+    scale 0.4s ease-out,
+    opacity 0.4s ease-out;
+}
+
+.mouse-light.is-hover {
+  scale: 1.9;
+}
+
+.mouse-light.is-row {
+  scale: 1.4;
+}
+
+.mouse-light.is-card {
+  scale: 0.6;
+}
+
+[data-light="soft"] .mouse-light {
+  opacity: 0.55;
+}
+
+[data-light="faint"] .mouse-light {
+  opacity: 0.28;
+}
+
 /* スマホ画面 */
 @media (max-width: 768px) {
   :root {
     --space-side: 20px;
     --space-bottom: 80px;
+  }
+}
+
+@media (hover: none) {
+  .mouse-light {
+    display: none;
   }
 }
