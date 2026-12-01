@@ -434,3 +434,34 @@
 .contact-box:focus-visible {
   color: var(--color-bg);
 }
+
+@media (max-width: 768px) {
+  /* HOME */
+  .home {
+    padding-top: 192px;
+  }
+
+  .hero-title {
+    font-size: 40px;
+    gap: 10px;
+  }
+
+  .hero-sub {
+    font-size: 14px;
+    gap: 5px;
+  }
+
+  .hero-sub img {
+    height: 15px;
+    width: 15px;
+  }
+
+  .open-to-work {
+    font-size: 14px;
+  }
+
+  .glow-2,
+  .glow-3 {
+    display: none;
+  }
+}

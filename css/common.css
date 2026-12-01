@@ -192,3 +192,51 @@
     display: none;
   }
 }
+
+/* スマホ画面 */
+@media (max-width: 768px) {
+  /* ヘッダー */
+  .header {
+    margin-top: 24px;
+  }
+
+  .logo {
+    font-size: 16px;
+  }
+
+  /* メニュー画面 */
+
+  .hamburger-line {
+    width: 36px;
+  }
+
+  .menu li {
+    font-size: 40px;
+  }
+
+  .hamburger[aria-expanded="true"] .hamburger-line:nth-child(3) {
+    width: 36px;
+  }
+
+  /* ページヘッダー */
+
+  .page-title {
+    font-size: 40px;
+  }
+
+  .page-sub {
+    font-size: 12px;
+  }
+
+  /* フッター */
+
+  .footer-inner {
+    flex-direction: column-reverse;
+    align-items: flex-start;
+    padding-block: 16px;
+  }
+
+  .footer-link {
+    gap: 24px;
+  }
+}
