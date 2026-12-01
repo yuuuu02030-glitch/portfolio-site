@@ -36,10 +36,66 @@
 }
 
 .dot {
+  position: relative;
   height: 15px;
   width: 15px;
   border-radius: 50%;
   background: var(--color-accent);
+}
+
+.hero-line {
+  overflow: hidden;
+}
+
+.hero-line span {
+  display: block;
+  animation: rise 0.7s cubic-bezier(0.22, 1, 0.36, 1) both;
+}
+
+.hero-line:nth-child(1) span {
+  animation-delay: 0.15s;
+}
+.hero-line:nth-child(2) span {
+  animation-delay: 0.3s;
+}
+.hero-line:nth-child(3) span {
+  animation-delay: 0.45s;
+}
+
+@keyframes rise {
+  from {
+    transform: translateY(100%);
+  }
+  to {
+    transform: translateY(0);
+  }
+}
+
+.dot::after {
+  content: "";
+  position: absolute;
+  inset: 0;
+  border-radius: 50%;
+  background: var(--color-accent);
+  animation: pulse 2s ease-out infinite;
+}
+
+@keyframes pulse {
+  from {
+    transform: scale(1);
+    opacity: 0.6;
+  }
+  to {
+    transform: scale(3);
+    opacity: 0;
+  }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .hero-line span,
+  .dot::after {
+    animation: none;
+  }
 }
 
 /* CREATION */
@@ -106,12 +162,14 @@
     transform 0.3s ease-out;
 }
 
-.work-row:hover .icon {
+.work-row:hover .icon,
+.work-row:focus-visible .icon {
   opacity: 1;
   transform: translateX(0);
 }
 
-.work-row:hover .work-thumb img {
+.work-row:hover .work-thumb img,
+.work-row:focus-visible .work-thumb img {
   filter: brightness(1);
 }
 
@@ -128,7 +186,8 @@
   transition: transform 0.35s ease-out;
 }
 
-.work-row:hover::after {
+.work-row:hover::after,
+.work-row:focus-visible::after {
   transform: scaleX(1);
 }
 /* WORKS */
