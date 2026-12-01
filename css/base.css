@@ -14,12 +14,17 @@
   --font-head: "Unbounded", sans-serif;
   --font-pixel: "Silkscreen", monospace;
   --font-body: "Inter", "Noto Sans JP", sans-serif;
+  --z-curtain: 100;
 }
 
 * {
   margin: 0;
   padding: 0;
   box-sizing: border-box;
+}
+
+html {
+  scroll-behavior: smooth;
 }
 
 body {
@@ -111,6 +116,57 @@ ol {
 
 [data-light="faint"] .mouse-light {
   opacity: 0.28;
+}
+
+/* 切り替え画面 */
+.curtain {
+  position: fixed;
+  inset: 0;
+  z-index: var(--z-curtain);
+  pointer-events: none;
+  background: var(--color-accent);
+  animation: curtain-out 0.4s ease-out 0.3s both;
+  display: grid;
+  place-items: center;
+}
+
+.curtain.is-leaving {
+  animation: curtain-in 0.4s ease-in both;
+}
+
+.curtain-logo {
+  font-family: var(--font-head);
+  font-weight: 700;
+  font-size: 40px;
+  color: var(--color-bg);
+}
+
+.curtain-logo span {
+  color: var(--color-text);
+}
+
+@keyframes curtain-in {
+  from {
+    clip-path: inset(0 100% 0 0);
+  }
+  to {
+    clip-path: inset(0 0 0 0);
+  }
+}
+
+@keyframes curtain-out {
+  from {
+    clip-path: inset(0 0 0 0);
+  }
+  to {
+    clip-path: inset(0 0 0 100%);
+  }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .curtain {
+    display: none;
+  }
 }
 
 /* スマホ画面 */
