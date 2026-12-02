@@ -44,6 +44,7 @@ main,
 }
 
 main {
+  flex: 1;
   padding-bottom: var(--space-bottom);
 }
 
@@ -169,16 +170,16 @@ ol {
   }
 }
 
+@media (hover: none) {
+  .mouse-light {
+    display: none;
+  }
+}
+
 /* スマホ画面 */
 @media (max-width: 768px) {
   :root {
     --space-side: 20px;
     --space-bottom: 80px;
-  }
-}
-
-@media (hover: none) {
-  .mouse-light {
-    display: none;
   }
 }
