@@ -27,6 +27,7 @@ links.forEach(function (link) {
     }
 
     event.preventDefault();
+    sessionStorage.setItem("curtain", "1");
     curtain.classList.add("is-leaving");
 
     curtain.addEventListener(

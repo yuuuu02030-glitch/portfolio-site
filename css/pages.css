@@ -379,13 +379,15 @@
   color: var(--color-bg);
 }
 
-.contact-box:hover .contact-arrow {
+.contact-box:hover .contact-arrow,
+.contact-box:focus-visible .contact-arrow {
   opacity: 1;
 }
 
 @media (hover: none) {
   .contact-arrow {
     color: var(--color-text);
+    opacity: 1;
   }
 }
 
