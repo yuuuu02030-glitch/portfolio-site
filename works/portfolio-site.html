@@ -68,16 +68,16 @@
 
       <div class="img-detail">
         <img
-          src="../images/iemiru-customer.webp"
-          alt="お客様画面：トップ、来場予約、予約完了"
+          src="../images/portfolio-sp.webp"
+          alt="スマホ版：HOME、CREATION、CONTACT"
         />
         <img
-          src="../images/iemiru-staff-reservations.webp"
-          alt="スタッフ画面：日ごとの予約一覧"
+          src="../images/portfolio-pc-home.webp"
+          alt="PC版HOME：マウスの光で見出しが照らされる"
         />
         <img
-          src="../images/iemiru-staff-customer.webp"
-          alt="管理職画面：顧客詳細と見学記録"
+          src="../images/portfolio-pc-creation.webp"
+          alt="PC版CREATION：ホバーで矢印と緑の線が出る"
         />
       </div>
 
@@ -85,49 +85,52 @@
         <section>
           <h2 class="sub-heading">OVERVIEW</h2>
           <p class="sub-text">
-            住宅総合展示場の来場予約・見学記録と、スタッフ向けの顧客管理ができるWebアプリです。
+            自分と制作物を紹介するポートフォリオサイトです。<br />
+            Figmaでのデザインから、コーディング、公開まで1人で行いました。
           </p>
         </section>
         <section>
           <h2 class="sub-heading">BACKGROUND</h2>
           <p class="sub-text">
-            住宅営業として、地域の工務店と合同で住宅総合展示場を運営していました。
-            お客様に紙で記入していただいた情報を、スタッフがスプレッドシートに手入力し、必要な情報を探すのも一苦労でした。
-            お客様と働く人、両方の負担を減らしたいと思い制作しました。
+            就職活動にあたって、作品と自分のことを知ってもらう場所を作りたいと思い制作しました。<br />
+            テンプレートは使わず、デザインから自分で作ることにこだわりました。<br />
+            「LEARNING / CREATING /
+            COLLECTING」には、学んで、作って、作品をどんどん集めていきたいという思いを込めています。<br />
+            黒を基調にしながら、緑の光やドット文字で遊び心を感じられるデザインにしました。
           </p>
         </section>
         <section>
           <h2 class="sub-heading">FEATURES</h2>
           <ul class="sub-text">
-            <li>・お客様：モデルハウス一覧、来場予約、見学記録の登録</li>
-            <li>・スタッフ：予約状況の確認、顧客情報の登録</li>
-            <li>・管理職：顧客情報の一覧・編集・削除</li>
+            <li>
+              ・マウスについてくる光と、光が当たった見出しが緑に変わる演出
+            </li>
+            <li>・ページ切り替えのアニメーション</li>
+            <li>・今いるページが緑になるハンバーガーメニュー</li>
+            <li>・スマホ・PC両方に対応したレスポンシブデザイン</li>
           </ul>
         </section>
         <section>
           <h2 class="sub-heading">TECH</h2>
-          <p class="sub-text">
-            React / Java（Spring Boot）/ Spring Security / MySQL / Docker /
-            Figma
-          </p>
+          <p class="sub-text">HTML / CSS / JavaScript / Figma / GitHub Pages</p>
         </section>
         <section>
           <h2 class="sub-heading">POINT</h2>
           <ul class="sub-text">
             <li>
-              ・権限ごとに見られる情報を分け、個人情報は管理職だけが閲覧できるようにしました。
+              ・ライブラリを使わず、JavaScriptだけでアニメーションを作りました。
             </li>
             <li>
-              ・接客準備用の画面では、住所を市区町村までに絞って表示しています。
+              ・ホバーができないスマホでは、演出を切り替えて見やすさを優先しました。
             </li>
             <li>
-              ・会員登録なしで、受付番号と電話番号だけで見学記録をつけられるようにしました。
+              ・「動きを減らす」設定の人には、アニメーションを止めるようにしました。
             </li>
           </ul>
         </section>
         <section>
           <h2 class="sub-heading">LINK</h2>
-          <p class="sub-text">
+          <p class="sub-text text-pc">
             GitHub
             <svg class="icon" viewBox="0 0 24 24" aria-hidden="true">
               <path d="M2 12h17.5M12 4.5l7.5 7.5-7.5 7.5" />
@@ -137,9 +140,20 @@
               target="_blank"
               rel="noopener"
             >
-              github.com/yuuuu02030-glitch/iemiru_app
+              github.com/yuuuu02030-glitch/portfolio-site
             </a>
           </p>
+          <a
+            href="https://github.com/yuuuu02030-glitch/portfolio-site"
+            target="_blank"
+            rel="noopener"
+            class="sub-text text-sp"
+          >
+            GitHubで見る
+            <svg class="icon" viewBox="0 0 24 24" aria-hidden="true">
+              <path d="M5 19L17.5 6.5M7.5 6.5h10v10" />
+            </svg>
+          </a>
         </section>
       </div>
 
