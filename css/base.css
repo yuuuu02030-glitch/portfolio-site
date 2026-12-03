@@ -204,6 +204,11 @@ body:not([data-light="strong"]) .bg-glows {
   body:not([data-light="strong"]) .bg-glows {
     display: block;
   }
+
+  .glow-2,
+  .glow-3 {
+    display: none;
+  }
 }
 
 /* 切り替え画面 */

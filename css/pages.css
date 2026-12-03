@@ -356,6 +356,7 @@
   width: 40px;
   height: 40px;
   color: var(--color-bg);
+  opacity: 0;
 }
 
 .contact-box::after {
@@ -376,6 +377,10 @@
 .contact-box:hover,
 .contact-box:focus-visible {
   color: var(--color-bg);
+}
+
+.contact-box:hover .contact-arrow {
+  opacity: 1;
 }
 
 @media (hover: none) {
