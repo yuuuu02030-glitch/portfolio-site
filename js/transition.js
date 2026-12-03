@@ -40,6 +40,14 @@ links.forEach(function (link) {
   });
 });
 
+curtain.addEventListener(
+  "animationend",
+  function () {
+    document.documentElement.classList.remove("is-entering");
+  },
+  { once: true },
+);
+
 window.addEventListener("pageshow", function (event) {
   if (event.persisted) {
     curtain.classList.remove("is-leaving");

@@ -214,22 +214,21 @@ body:not([data-light="strong"]) .bg-glows {
 /* 切り替え画面 */
 .curtain {
   position: fixed;
-  visibility: hidden;
   inset: 0;
   z-index: var(--z-curtain);
   pointer-events: none;
   background: var(--color-accent);
-  display: grid;
+  display: none;
   place-items: center;
 }
 
 .is-entering .curtain {
-  visibility: visible;
+  display: grid;
   animation: curtain-out 0.4s ease-out 0.3s both;
 }
 
 .curtain.is-leaving {
-  visibility: visible;
+  display: grid;
   animation: curtain-in 0.4s ease-in both;
 }
 
@@ -259,7 +258,6 @@ body:not([data-light="strong"]) .bg-glows {
   }
   to {
     clip-path: inset(0 0 0 100%);
-    visibility: hidden;
   }
 }
 
